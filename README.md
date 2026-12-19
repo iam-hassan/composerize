@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@composerize](https://github.com/composerize) in [composerize/composerize](https://github.com/composerize/composerize).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # composerize
 
 [![Build Status](https://travis-ci.org/magicmark/composerize.svg?branch=master)](https://travis-ci.com/github/magicmark/composerize)
